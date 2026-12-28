@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background: linear-gradient(180deg, #f0f6ff 0%, #f8fafc 45%, #f1f5f9 100%);
+  color: #0f172a;
+  min-height: 100vh;
+}
