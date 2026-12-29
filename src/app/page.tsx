@@ -280,7 +280,7 @@ export default function HomePage() {
                   <span
                     className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${mood.badgeClass}`}
                   >
-                    {mood.label}
+                    {mood.emoji} {mood.label}
                   </span>
                 </div>
                 <p className="mt-1 text-xs text-slate-700">{mood.reason}</p>
